@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Tech Empower | Innovative IT Solutions & Software Development</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Empowering businesses through cutting-edge technology. We deliver custom software development, mobile apps, web solutions, cloud integration, and UI/UX design.">
+    <meta name="keywords" content="Software Development, Web Development, Mobile Apps, Cloud Solutions, Digital Marketing, UI/UX Design, Web Tech Empower">
+    <meta name="author" content="Web Tech Empower">
+    <link rel="canonical" href="http://www.webtechempower.com/">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="http://www.webtechempower.com/">
+    <meta property="og:title" content="Web Tech Empower | Innovative IT Solutions & Software Development">
+    <meta property="og:description" content="Empowering businesses through cutting-edge technology. We deliver custom software development, mobile apps, web solutions, cloud integration, and UI/UX design.">
+    <meta property="og:image" content="images/hero-laptop.png">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="http://www.webtechempower.com/">
+    <meta property="twitter:title" content="Web Tech Empower | Innovative IT Solutions & Software Development">
+    <meta property="twitter:description" content="Empowering businesses through cutting-edge technology. We deliver custom software development, mobile apps, web solutions, cloud integration, and UI/UX design.">
+    <meta property="twitter:image" content="images/hero-laptop.png">
+
+    <!-- Content Security Policy -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com https://cdn.jsdelivr.net; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net; font-src 'self' https://fonts.gstatic.com https://cdn.jsdelivr.net; script-src 'self' https://cdn.jsdelivr.net;">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap CSS CDN with SRI -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    
+    <!-- Bootstrap Icons CDN with SRI -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" integrity="sha384-XGjxtQfXaH2tnPFa9x+ruJTuLE3Aa6LhHSWRr1XeTyhezb4abCG4ccI5AkVDxqC+" crossorigin="anonymous">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="navbar-wrapper fixed-top">
+        <nav class="navbar navbar-expand-lg navbar-light bg-white" aria-label="Main Navigation">
+            <div class="container py-2">
+                <a class="navbar-brand d-flex align-items-center" href="#home" id="navbar-brand-logo">
+                    <svg class="logo-icon me-2" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <circle cx="20" cy="20" r="18" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="2"/>
+                        <path d="M12 20C12 15.5817 15.5817 12 20 12C24.4183 12 28 15.5817 28 20C28 24.4183 24.4183 28 20 28" stroke="#0046C7" stroke-width="3" stroke-linecap="round"/>
+                        <path d="M16 24C16 21.7909 17.7909 20 20 20C22.2091 20 24 21.7909 24 24C24 26.2091 22.2091 28 20 28" stroke="#EF4444" stroke-width="3" stroke-linecap="round"/>
+                        <circle cx="20" cy="20" r="3" fill="#0A192F"/>
+                    </svg>
+                    <div class="brand-text-wrapper">
+                        <span class="brand-name"><span class="text-blue-dark">Web</span> <span class="text-blue-primary">Tech</span> <span class="text-danger-coral">Empower</span></span>
+                        <span class="brand-subtitle">Empowering Businesses Through Tech</span>
+                    </div>
+                </a>
+                
+                <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#services">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#solutions">Solutions</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#portfolio">Portfolio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#blog">Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact</a>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary-cta d-none d-lg-inline-flex align-items-center">
+                        Get a Free Quote
+                        <svg class="ms-2" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <path d="M3.33331 8H12.6666" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M8 3.33331L12.6667 7.99998L8 12.6666" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="home" class="hero-section position-relative overflow-hidden">
+            <div class="container position-relative z-2">
+                <div class="row align-items-center min-vh-100 pt-5 mt-4">
+                    <div class="col-lg-6 col-12 text-center text-lg-start hero-text-col">
+                        <span class="hero-subtitle text-uppercase fw-bold mb-3 d-inline-block">WE TURN IDEAS INTO POWERFUL DIGITAL SOLUTIONS</span>
+                        <h1 class="hero-title fw-extra-bold mb-3">
+                            Empowering <br>
+                            Businesses Through <br>
+                            <span class="text-gradient">Technology</span>
+                        </h1>
+                        <p class="hero-description text-muted mb-4 lead">
+                            We design, develop and deliver innovative software solutions that drive growth, automate processes and create long-term value for your business.
+                        </p>
+                        <div class="hero-buttons d-flex flex-column flex-sm-row justify-content-center justify-content-lg-start gap-3 mb-5">
+                            <a href="#contact" class="btn btn-hero-primary d-inline-flex align-items-center justify-content-center">
+                                Let's Talk
+                                <svg class="ms-2" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                    <path d="M3.33331 8H12.6666" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M8 3.33331L12.6667 7.99998L8 12.6666" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                            <a href="#services" class="btn btn-hero-secondary d-inline-flex align-items-center justify-content-center">
+                                Explore Services
+                                <svg class="ms-2" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                    <path d="M3.33331 8H12.6666" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M8 3.33331L12.6667 7.99998L8 12.6666" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-6 col-12 hero-visual-col position-relative mt-5 mt-lg-0">
+                        <div class="hero-image-wrapper">
+                            <img src="images/hero-laptop.png" alt="Dashboard on Laptop and Mobile phone" class="img-fluid hero-main-img">
+                            
+                            <!-- Floating Card 1 -->
+                            <div class="floating-card card-projects shadow-lg d-flex align-items-center px-3 py-2 border">
+                                <div class="icon-box me-3 rounded-circle d-flex align-items-center justify-content-center bg-blue-light">
+                                    <i class="bi bi-briefcase-fill text-blue-primary fs-5"></i>
+                                </div>
+                                <div>
+                                    <span class="card-subtitle text-muted d-block small">Projects Delivered</span>
+                                    <strong class="card-title fs-5">120+</strong>
+                                </div>
+                            </div>
+                            
+                            <!-- Floating Card 2 -->
+                            <div class="floating-card card-satisfaction shadow-lg d-flex align-items-center px-3 py-2 border">
+                                <div class="icon-box me-3 rounded-circle d-flex align-items-center justify-content-center bg-red-light">
+                                    <i class="bi bi-heart-fill text-danger-coral fs-5"></i>
+                                </div>
+                                <div>
+                                    <span class="card-subtitle text-muted d-block small">Client Satisfaction</span>
+                                    <strong class="card-title fs-5">98%</strong>
+                                </div>
+                            </div>
+                            
+                            <!-- Floating Card 3 -->
+                            <div class="floating-card card-experience shadow-lg d-flex align-items-center px-3 py-2 border">
+                                <div class="icon-box me-3 rounded-circle d-flex align-items-center justify-content-center bg-purple-light">
+                                    <i class="bi bi-award-fill text-purple fs-5"></i>
+                                </div>
+                                <div>
+                                    <span class="card-subtitle text-muted d-block small">Years of Experience</span>
+                                    <strong class="card-title fs-5">5+</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Trust Section / Brand Logos -->
+                <div class="trust-banner pt-4 pb-5">
+                    <p class="trust-title text-center text-uppercase text-muted fw-bold small mb-4">Trusted By Businesses Worldwide</p>
+                    <div class="row row-cols-2 row-cols-sm-3 row-cols-md-6 g-4 align-items-center justify-content-center brand-logos-row">
+                        <!-- Google -->
+                        <div class="col text-center d-flex justify-content-center brand-logo-item">
+                            <svg width="100" height="36" viewBox="0 0 100 36" fill="currentColor" class="brand-svg-logo text-muted" aria-label="Google">
+                                <path d="M12.2 24.3c-2.3 0-4.3-.8-5.9-2.4C4.7 20.3 3.9 18.3 3.9 16c0-2.3.8-4.3 2.4-5.9 1.6-1.6 3.6-2.4 5.9-2.4 2 0 3.7.7 5.1 2.1l-2 2c-.9-.9-2-1.4-3.1-1.4-1.6 0-3 1-3.5 2.5-.2.5-.3 1.1-.3 1.7s.1 1.2.3 1.7c.6 1.5 1.9 2.5 3.5 2.5 1.2 0 2.2-.4 3-1.2.7-.7 1.1-1.7 1.2-2.9H12.2V13h8.3c.1.4.1.9.1 1.4 0 2.6-.8 4.7-2.5 6.4-1.6 1.7-3.7 2.5-5.9 2.5zm19.8 0c-1.7 0-3.1-.4-4.3-1.3-1.2-.8-2.1-2-2.7-3.3s-.9-2.8-.9-4.3.3-3 .9-4.3 1.5-2.5 2.7-3.3c1.2-.8 2.6-1.3 4.3-1.3s3.1.4 4.3 1.3c1.2.8 2.1 2 2.7 3.3s.9 2.8.9 4.3-.3 3-.9 4.3-1.5 2.5-2.7 3.3c-1.2.9-2.6 1.3-4.3 1.3zm0-2.9c.8 0 1.6-.2 2.2-.6.7-.4 1.2-1 1.6-1.7.4-.7.6-1.6.6-2.6s-.2-1.8-.6-2.6c-.4-.7-.9-1.3-1.6-1.7-.7-.4-1.4-.6-2.2-.6s-1.6.2-2.2.6c-.7.4-1.2 1-1.6 1.7-.4.7-.6 1.6-.6 2.6s.2 1.8.6 2.6c.4.7.9 1.3 1.6 1.7.7.4 1.4.6 2.2.6zm15.7 2.9c-1.7 0-3.1-.4-4.3-1.3-1.2-.8-2.1-2-2.7-3.3s-.9-2.8-.9-4.3.3-3 .9-4.3 1.5-2.5 2.7-3.3c1.2-.8 2.6-1.3 4.3-1.3s3.1.4 4.3 1.3c1.2.8 2.1 2 2.7 3.3s.9 2.8.9 4.3-.3 3-.9 4.3-1.5 2.5-2.7 3.3c-1.2.9-2.6 1.3-4.3 1.3zm0-2.9c.8 0 1.6-.2 2.2-.6.7-.4 1.2-1 1.6-1.7.4-.7.6-1.6.6-2.6s-.2-1.8-.6-2.6c-.4-.7-.9-1.3-1.6-1.7-.7-.4-1.4-.6-2.2-.6s-1.6.2-2.2.6c-.7.4-1.2 1-1.6 1.7-.4.7-.6 1.6-.6 2.6s.2 1.8.6 2.6c.4.7.9 1.3 1.6 1.7.7.4 1.4.6 2.2.6zm15.4 3.2c-1.7 0-3.1-.4-4.2-1.3-1.1-.9-1.8-2-2.2-3.4l2.7-1.1c.3.8.8 1.5 1.5 2 .7.5 1.4.8 2.3.8 1.1 0 2-.3 2.6-.9.6-.6.9-1.4.9-2.5V19c-.6.8-1.4 1.3-2.3 1.6-.9.3-1.9.4-2.8.4-1.6 0-3-.4-4.1-1.3-1.1-.9-2-2.1-2.5-3.5-.5-1.4-.8-2.9-.8-4.5 0-1.6.3-3.1.8-4.5.5-1.4 1.4-2.6 2.5-3.5 1.1-.9 2.5-1.3 4.1-1.3 1 0 1.9.1 2.8.4.9.3 1.7.8 2.3 1.6V8.1h3.1V19c0 2-.6 3.6-1.7 4.7-1.2 1-2.8 1.6-4.7 1.6zm.5-7.9c.8 0 1.5-.2 2.1-.6s1-.9 1.3-1.6c.3-.7.5-1.5.5-2.4 0-1-.2-1.8-.5-2.5-.3-.7-.8-1.2-1.3-1.6-.6-.4-1.3-.6-2.1-.6-.8 0-1.5.2-2.1.6s-1 .9-1.3 1.6c-.3.7-.5 1.5-.5 2.5 0 1 .2 1.8.5 2.5.3.7.8 1.2 1.3 1.6.6.4 1.3.6 2.1.6zM82 24.3V2.4h3.1v21.9H82zm11.5 0c-1.7 0-3.1-.4-4.2-1.3-1.1-.8-2-2-2.6-3.4-.6-1.4-.9-2.9-.9-4.5 0-1.6.3-3.1.8-4.5.6-1.4 1.4-2.5 2.5-3.3 1.1-.8 2.4-1.3 3.9-1.3 1.6 0 2.9.4 3.9 1.1 1 .7 1.8 1.8 2.3 3.1l-6.8 2.8c.4.8.9 1.4 1.6 1.8.7.4 1.5.6 2.3.6 1.1 0 1.9-.3 2.5-.8s1-1.2 1.2-2l2.7.9c-.4 1.2-1.2 2.2-2.3 3-1.1.8-2.6 1.2-4.2 1.2zm-.5-13.8c-.7 0-1.3.2-1.9.5s-1 .9-1.2 1.5c-.3.6-.4 1.3-.4 2.1l5 2.1c-.2-.7-.5-1.3-1-1.8-.5-.5-1.1-.7-.8-.7z"/>
+                            </svg>
+                        </div>
+                        <!-- Microsoft -->
+                        <div class="col text-center d-flex justify-content-center brand-logo-item">
+                            <svg width="110" height="36" viewBox="0 0 110 36" fill="currentColor" class="brand-svg-logo text-muted" aria-label="Microsoft">
+                                <path d="M4 4h12v12H4zm14 0h12v12H18zM4 18h12v12H4zm14 0h12v12H18z" fill="#7F7F7F"/>
+                                <path d="M42.2 24.3V9.6H46v2.3c.6-.9 1.4-1.6 2.3-2.1.9-.5 1.9-.7 3-.7 1.8 0 3.2.5 4.2 1.6 1 1.1 1.5 2.6 1.5 4.6v9H53v-8.4c0-1.2-.3-2.1-.9-2.7-.6-.6-1.4-.9-2.4-.9-1 0-1.8.3-2.4.9-.6.6-.9 1.5-.9 2.7v8.4h-4.2zm20.5-18c0-.6.2-1.1.6-1.5.4-.4.9-.6 1.5-.6.6 0 1.1.2 1.5.6.4.4.6.9.6 1.5s-.2 1.1-.6 1.5c-.4.4-.9.6-1.5.6-.6 0-1.1-.2-1.5-.6-.4-.4-.6-.9-.6-1.5zm.3 18V9.6H67v14.7h-4zm15.7 0c-1.7 0-3.1-.4-4.3-1.3-1.2-.8-2.1-2-2.7-3.3s-.9-2.8-.9-4.3c0-1.5.3-3 .9-4.3s1.5-2.5 2.7-3.3c1.2-.8 2.6-1.3 4.3-1.3s3.1.4 4.3 1.3c1.2.8 2.1 2 2.7 3.3s.9 2.8.9 4.3c0 1.5-.3 3-.9 4.3s-1.5 2.5-2.7 3.3c-1.2.9-2.6 1.3-4.3 1.3zm0-2.9c.8 0 1.6-.2 2.2-.6s1.2-1 1.6-1.7c.4-.7.6-1.6.6-2.6s-.2-1.8-.6-2.6c-.4-.7-.9-1.3-1.6-1.7-.7-.4-1.4-.6-2.2-.6s-1.6.2-2.2.6c-.7.4-1.2 1-1.6 1.7-.4.7-.6 1.6-.6 2.6s.2 1.8.6 2.6c.4.7.9 1.3 1.6 1.7.7.4 1.4.6 2.2.6z"/>
+                            </svg>
+                        </div>
+                        <!-- AWS -->
+                        <div class="col text-center d-flex justify-content-center brand-logo-item">
+                            <svg width="65" height="36" viewBox="0 0 65 36" fill="currentColor" class="brand-svg-logo text-muted" aria-label="AWS">
+                                <path d="M12.3 22.8c-1.3.9-3 1.4-4.7 1.4-2.3 0-4.3-.8-5.9-2.4C.1 20.2-.4 18.2-.4 15.9c0-2.3.5-4.3 2.1-5.9 1.6-1.6 3.6-2.4 5.9-2.4 1.7 0 3.4.5 4.7 1.4l-1.8 2c-.9-.7-1.9-1.1-2.9-1.1-1.6 0-3 1-3.5 2.5-.2.5-.3 1.1-.3 1.7s.1 1.2.3 1.7c.5 1.5 1.9 2.5 3.5 2.5 1 0 2-.4 2.9-1.1l1.8 2zm6.2 1.2h-3.6l-5.6-14.7H13l3.6 10 3.6-10h3.6l3.6 10 3.6-10H38l-5.6 14.7h-3.6L25 14l-6.5 10zM50 24.3c-2.3 0-4.1-.7-5.3-2-1.2-1.3-1.8-3.1-1.8-5.5v-.9h3.6v.9c0 1.4.3 2.5.9 3.2.6.7 1.5 1.1 2.6 1.1s2-.4 2.6-1.1c.6-.7.9-1.8.9-3.2v-.9c-.6.8-1.4 1.3-2.3 1.6-.9.3-1.9.4-2.8.4-1.6 0-3-.4-4.1-1.3-1.1-.9-2-2.1-2.5-3.5-.5-1.4-.8-2.9-.8-4.5 0-1.6.3-3.1.8-4.5.5-1.4 1.4-2.6 2.5-3.5 1.1-.9 2.5-1.3 4.1-1.3 1 0 1.9.1 2.8.4.9.3 1.7.8 2.3 1.6V8.1h3.1V17c0 2.2-.6 3.9-1.8 5.2-1.2 1.4-3 2.1-5.3 2.1z"/>
+                            </svg>
+                        </div>
+                        <!-- Laravel -->
+                        <div class="col text-center d-flex justify-content-center brand-logo-item">
+                            <svg width="90" height="36" viewBox="0 0 90 36" fill="currentColor" class="brand-svg-logo text-muted" aria-label="Laravel">
+                                <path d="M14.6 26.5L6.2 18.1V7.1h3.1v8.8l6.9 6.9 6.9-6.9V7.1h3.1v11l-8.4 8.4-3.2 3.2-3.1-3.2zM38 24.3c-1.8 0-3.3-.4-4.5-1.3-1.2-.9-2.1-2.1-2.7-3.5-.6-1.4-.9-2.9-.9-4.5 0-1.6.3-3.1.9-4.5.6-1.4 1.5-2.6 2.7-3.5 1.2-.9 2.7-1.3 4.5-1.3s3.3.4 4.5 1.3c1.2.9 2.1 2.1 2.7 3.5s.9 2.9.9 4.5c0 1.6-.3 3.1-.9 4.5-.6 1.4-1.5 2.6-2.7 3.5-1.2.9-2.7 1.3-4.5 1.3zm0-2.9c.8 0 1.5-.2 2.1-.6.6-.4 1.1-1 1.4-1.7.3-.7.5-1.6.5-2.6s-.2-1.8-.5-2.5c-.3-.7-.8-1.3-1.4-1.7-.6-.4-1.3-.6-2.1-.6s-1.5.2-2.1.6c-.6.4-1.1 1-1.4 1.7-.3.7-.5 1.6-.5 2.5s.2 1.8.5 2.6c.3.7.8 1.3 1.4 1.7.6.4 1.3.6 2.1.6zm13-11.8h3.1l6 14.7h-3.3l-1.4-3.8h-6l-1.4 3.8h-3.3l6-14.7zm.8 8.4l2.1-5.8 2.1 5.8h-4.2zm14-8.4c1.8 0 3.2.5 4.2 1.6 1 1.1 1.5 2.6 1.5 4.6v9H67.2V9.6H71v2.3c.6-.9 1.4-1.6 2.3-2.1.9-.5 1.9-.7 3-.7zm-1.3 11.8v-8.4c0-1.2-.3-2.1-.9-2.7-.6-.6-1.4-.9-2.4-.9-1 0-1.8.3-2.4.9-.6.6-.9 1.5-.9 2.7v8.4h-4.2V9.6h3.6V12c.6-.9 1.4-1.6 2.3-2.1.9-.5 1.9-.7 3-.7 1.8 0 3.2.5 4.2 1.6 1 1.1 1.5 2.6 1.5 4.6v9h-4.2z"/>
+                            </svg>
+                        </div>
+                        <!-- Shopify -->
+                        <div class="col text-center d-flex justify-content-center brand-logo-item">
+                            <svg width="95" height="36" viewBox="0 0 95 36" fill="currentColor" class="brand-svg-logo text-muted" aria-label="Shopify">
+                                <path d="M12.3 22.8c-1.3.9-3 1.4-4.7 1.4-2.3 0-4.3-.8-5.9-2.4C.1 20.2-.4 18.2-.4 15.9c0-2.3.5-4.3 2.1-5.9 1.6-1.6 3.6-2.4 5.9-2.4 1.7 0 3.4.5 4.7 1.4l-1.8 2c-.9-.7-1.9-1.1-2.9-1.1-1.6 0-3 1-3.5 2.5-.2.5-.3 1.1-.3 1.7s.1 1.2.3 1.7c.5 1.5 1.9 2.5 3.5 2.5 1 0 2-.4 2.9-1.1l1.8 2zm10 1.5c-1.8 0-3.2-.5-4.2-1.6-1-1.1-1.5-2.6-1.5-4.6V4.4h3.1v14.7c0 1.2.3 2.1.9 2.7.6.6 1.4.9 2.4.9 1 0 1.8-.3 2.4-.9.6-.6.9-1.5.9-2.7V4.4h3.1v14.7c0 2-.6 3.5-1.6 4.6-1 1.1-2.4 1.6-4.2 1.6zm12.3-3.2V9.6h3.6v2.3c.6-.9 1.4-1.6 2.3-2.1.9-.5 1.9-.7 3-.7 1.8 0 3.2.5 4.2 1.6 1 1.1 1.5 2.6 1.5 4.6v9H50.2v-8.4c0-1.2-.3-2.1-.9-2.7-.6-.6-1.4-.9-2.4-.9-1 0-1.8.3-2.4.9-.6.6-.9 1.5-.9 2.7v8.4h-4.2zm20.4 3.2c-1.7 0-3.1-.4-4.3-1.3-1.2-.8-2.1-2-2.7-3.3s-.9-2.8-.9-4.3c0-1.5.3-3 .9-4.3s1.5-2.5 2.7-3.3c1.2-.8 2.6-1.3 4.3-1.3s3.1.4 4.3 1.3c1.2.8 2.1 2 2.7 3.3s.9 2.8.9 4.3c0 1.5-.3 3-.9 4.3s-1.5 2.5-2.7 3.3c-1.2.9-2.6 1.3-4.3 1.3zm0-2.9c.8 0 1.6-.2 2.2-.6.7-.4 1.2-1 1.6-1.7.4-.7.6-1.6.6-2.6s-.2-1.8-.6-2.6c-.4-.7-.9-1.3-1.6-1.7-.7-.4-1.4-.6-2.2-.6s-1.6.2-2.2.6c-.7.4-1.2 1-1.6 1.7-.4.7-.6 1.6-.6 2.6s.2 1.8.6 2.6c.4.7.9 1.3 1.6 1.7.7.4 1.4.6 2.2.6zm15 3.2c-2.3 0-4.1-.7-5.3-2-1.2-1.3-1.8-3.1-1.8-5.5v-.9h3.6v.9c0 1.4.3 2.5.9 3.2.6.7 1.5 1.1 2.6 1.1s2-.4 2.6-1.1c.6-.7.9-1.8.9-3.2v-.9c-.6.8-1.4 1.3-2.3 1.6-.9.3-1.9.4-2.8.4-1.6 0-3-.4-4.1-1.3-1.1-.9-2-2.1-2.5-3.5-.5-1.4-.8-2.9-.8-4.5 0-1.6.3-3.1.8-4.5.5-1.4 1.4-2.6 2.5-3.5 1.1-.9 2.5-1.3 4.1-1.3 1 0 1.9.1 2.8.4.9.3 1.7.8 2.3 1.6V8.1h3.1V17c0 2.2-.6 3.9-1.8 5.2-1.2 1.4-3 2.1-5.3 2.1z"/>
+                            </svg>
+                        </div>
+                        <!-- DigitalOcean -->
+                        <div class="col text-center d-flex justify-content-center brand-logo-item">
+                            <svg width="120" height="36" viewBox="0 0 120 36" fill="currentColor" class="brand-svg-logo text-muted" aria-label="DigitalOcean">
+                                <path d="M11.6 24.3c-2.3 0-4.3-.8-5.9-2.4C4.1 20.3 3.3 18.3 3.3 16c0-2.3.8-4.3 2.4-5.9 1.6-1.6 3.6-2.4 5.9-2.4 2 0 3.7.7 5.1 2.1l-2 2c-.9-.9-2-1.4-3.1-1.4-1.6 0-3 1-3.5 2.5-.2.5-.3 1.1-.3 1.7s.1 1.2.3 1.7c.6 1.5 1.9 2.5 3.5 2.5 1.2 0 2.2-.4 3-1.2.7-.7 1.1-1.7 1.2-2.9H11.6V13h8.3c.1.4.1.9.1 1.4 0 2.6-.8 4.7-2.5 6.4-1.6 1.7-3.7 2.5-5.9 2.5zm19.8 0c-1.7 0-3.1-.4-4.3-1.3-1.2-.8-2.1-2-2.7-3.3s-.9-2.8-.9-4.3.3-3 .9-4.3 1.5-2.5 2.7-3.3c1.2-.8 2.6-1.3 4.3-1.3s3.1.4 4.3 1.3c1.2.8 2.1 2 2.7 3.3s.9 2.8.9 4.3-.3 3-.9 4.3-1.5 2.5-2.7 3.3c-1.2.9-2.6 1.3-4.3 1.3zm0-2.9c.8 0 1.6-.2 2.2-.6.7-.4 1.2-1 1.6-1.7.4-.7.6-1.6.6-2.6s-.2-1.8-.6-2.6c-.4-.7-.9-1.3-1.6-1.7-.7-.4-1.4-.6-2.2-.6s-1.6.2-2.2.6c-.7.4-1.2 1-1.6 1.7-.4.7-.6 1.6-.6 2.6s.2 1.8.6 2.6c.4.7.9 1.3 1.6 1.7.7.4 1.4.6 2.2.6zm15.7 2.9c-1.7 0-3.1-.4-4.3-1.3-1.2-.8-2.1-2-2.7-3.3s-.9-2.8-.9-4.3.3-3 .9-4.3 1.5-2.5 2.7-3.3c1.2-.8 2.6-1.3 4.3-1.3s3.1.4 4.3 1.3c1.2.8 2.1 2 2.7 3.3s.9 2.8.9 4.3-.3 3-.9 4.3-1.5 2.5-2.7 3.3c-1.2.9-2.6 1.3-4.3 1.3zm0-2.9c.8 0 1.6-.2 2.2-.6.7-.4 1.2-1 1.6-1.7.4-.7.6-1.6.6-2.6s-.2-1.8-.6-2.6c-.4-.7-.9-1.3-1.6-1.7-.7-.4-1.4-.6-2.2-.6s-1.6.2-2.2.6c-.7.4-1.2 1-1.6 1.7-.4.7-.6 1.6-.6 2.6s.2 1.8.6 2.6c.4.7.9 1.3 1.6 1.7.7.4 1.4.6 2.2.6z"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section py-6 bg-light-gradient">
+            <div class="container text-center">
+                <div class="section-header max-w-700 mx-auto mb-5">
+                    <span class="section-subtitle text-uppercase text-danger-coral fw-bold small d-inline-block mb-2">Our Services</span>
+                    <h2 class="section-title fw-bold text-blue-dark mb-3">Complete IT Solutions For Your Business</h2>
+                    <p class="section-desc text-muted">We provide end-to-end IT services to help you build, scale and succeed in today's competitive digital landscape.</p>
+                </div>
+                
+                <div class="row g-4 mt-2">
+                    <!-- Web Development -->
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <article class="service-card text-center p-4 bg-white border h-100 transition-all rounded">
+                            <div class="service-icon-box mb-4 mx-auto rounded-circle d-flex align-items-center justify-content-center bg-blue-light">
+                                <i class="bi bi-laptop text-blue-primary fs-3"></i>
+                            </div>
+                            <h3 class="service-card-title fw-bold fs-5 mb-3">Web Development</h3>
+                            <p class="service-card-text text-muted mb-4">Modern, responsive and high-performance websites built with latest technologies.</p>
+                            <a href="#contact" class="service-link d-inline-flex align-items-center fw-semibold text-blue-primary">
+                                Learn More
+                                <svg class="ms-2 arrow-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                    <path d="M3.33331 8H12.6666" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M8 3.33331L12.6667 7.99998L8 12.6666" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </article>
+                    </div>
+                    <!-- Mobile App Development -->
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <article class="service-card text-center p-4 bg-white border h-100 transition-all rounded">
+                            <div class="service-icon-box mb-4 mx-auto rounded-circle d-flex align-items-center justify-content-center bg-red-light">
+                                <i class="bi bi-phone text-danger-coral fs-3"></i>
+                            </div>
+                            <h3 class="service-card-title fw-bold fs-5 mb-3">Mobile App Development</h3>
+                            <p class="service-card-text text-muted mb-4">Custom Android & iOS apps that deliver exceptional user experiences.</p>
+                            <a href="#contact" class="service-link d-inline-flex align-items-center fw-semibold text-blue-primary">
+                                Learn More
+                                <svg class="ms-2 arrow-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                    <path d="M3.33331 8H12.6666" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M8 3.33331L12.6667 7.99998L8 12.6666" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </article>
+                    </div>
+                    <!-- Software Development -->
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <article class="service-card text-center p-4 bg-white border h-100 transition-all rounded">
+                            <div class="service-icon-box mb-4 mx-auto rounded-circle d-flex align-items-center justify-content-center bg-purple-light">
+                                <i class="bi bi-code-square text-purple fs-3"></i>
+                            </div>
+                            <h3 class="service-card-title fw-bold fs-5 mb-3">Software Development</h3>
+                            <p class="service-card-text text-muted mb-4">Scalable and secure software solutions tailored to your business needs.</p>
+                            <a href="#contact" class="service-link d-inline-flex align-items-center fw-semibold text-blue-primary">
+                                Learn More
+                                <svg class="ms-2 arrow-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                    <path d="M3.33331 8H12.6666" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M8 3.33331L12.6667 7.99998L8 12.6666" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </article>
+                    </div>
+                    <!-- Cloud Solutions -->
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <article class="service-card text-center p-4 bg-white border h-100 transition-all rounded">
+                            <div class="service-icon-box mb-4 mx-auto rounded-circle d-flex align-items-center justify-content-center bg-blue-light">
+                                <i class="bi bi-cloud-check text-blue-primary fs-3"></i>
+                            </div>
+                            <h3 class="service-card-title fw-bold fs-5 mb-3">Cloud Solutions</h3>
+                            <p class="service-card-text text-muted mb-4">Secure, scalable and cost-effective cloud solutions for modern businesses.</p>
+                            <a href="#contact" class="service-link d-inline-flex align-items-center fw-semibold text-blue-primary">
+                                Learn More
+                                <svg class="ms-2 arrow-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                    <path d="M3.33331 8H12.6666" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M8 3.33331L12.6667 7.99998L8 12.6666" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </article>
+                    </div>
+                    <!-- Digital Marketing -->
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <article class="service-card text-center p-4 bg-white border h-100 transition-all rounded">
+                            <div class="service-icon-box mb-4 mx-auto rounded-circle d-flex align-items-center justify-content-center bg-red-light">
+                                <i class="bi bi-megaphone text-danger-coral fs-3"></i>
+                            </div>
+                            <h3 class="service-card-title fw-bold fs-5 mb-3">Digital Marketing</h3>
+                            <p class="service-card-text text-muted mb-4">Boost your online presence and grow your business with smart marketing.</p>
+                            <a href="#contact" class="service-link d-inline-flex align-items-center fw-semibold text-blue-primary">
+                                Learn More
+                                <svg class="ms-2 arrow-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                    <path d="M3.33331 8H12.6666" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M8 3.33331L12.6667 7.99998L8 12.6666" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </article>
+                    </div>
+                    <!-- UI/UX Design -->
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <article class="service-card text-center p-4 bg-white border h-100 transition-all rounded">
+                            <div class="service-icon-box mb-4 mx-auto rounded-circle d-flex align-items-center justify-content-center bg-purple-light">
+                                <i class="bi bi-palette text-purple fs-3"></i>
+                            </div>
+                            <h3 class="service-card-title fw-bold fs-5 mb-3">UI/UX Design</h3>
+                            <p class="service-card-text text-muted mb-4">Creative and user-centric designs that enhance engagement and growth.</p>
+                            <a href="#contact" class="service-link d-inline-flex align-items-center fw-semibold text-blue-primary">
+                                Learn More
+                                <svg class="ms-2 arrow-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                    <path d="M3.33331 8H12.6666" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M8 3.33331L12.6667 7.99998L8 12.6666" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section id="about" class="why-choose-us-section py-6 position-relative text-white overflow-hidden">
+            <div class="glow-effect position-absolute top-0 start-0 z-0"></div>
+            <div class="container position-relative z-1">
+                <div class="row align-items-center">
+                    <div class="col-lg-5 col-12 mb-5 mb-lg-0 text-center text-lg-start">
+                        <span class="why-subtitle text-uppercase text-danger-coral fw-bold small mb-2 d-inline-block">Why Choose Us</span>
+                        <h2 class="why-title fw-bold text-white mb-3">We Deliver Solutions That Drive Results</h2>
+                        <p class="why-desc text-white-50 mb-4">
+                            We combine innovation, technology and expertise to deliver solutions that help your business grow faster and smarter.
+                        </p>
+                        <a href="#about" class="btn btn-why-cta d-inline-flex align-items-center justify-content-center">
+                            Know More About Us
+                            <svg class="ms-2" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path d="M3.33331 8H12.6666" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M8 3.33331L12.6667 7.99998L8 12.6666" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                    
+                    <div class="col-lg-7 col-12">
+                        <div class="row g-4">
+                            <!-- Experienced Team -->
+                            <div class="col-md-6 col-12">
+                                <div class="why-item d-flex align-items-start p-3 rounded h-100 transition-all border border-secondary-subtle">
+                                    <div class="why-icon-box me-3 rounded-circle d-flex align-items-center justify-content-center flex-shrink-0 bg-red-coral-dark">
+                                        <i class="bi bi-people-fill text-white fs-5"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="why-item-title fw-bold fs-6 text-white mb-1">Experienced Team</h3>
+                                        <p class="why-item-text text-white-50 small mb-0">Skilled professionals dedicated to your success.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Quality Solutions -->
+                            <div class="col-md-6 col-12">
+                                <div class="why-item d-flex align-items-start p-3 rounded h-100 transition-all border border-secondary-subtle">
+                                    <div class="why-icon-box me-3 rounded-circle d-flex align-items-center justify-content-center flex-shrink-0 bg-blue-accent-dark">
+                                        <i class="bi bi-shield-fill-check text-white fs-5"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="why-item-title fw-bold fs-6 text-white mb-1">Quality Solutions</h3>
+                                        <p class="why-item-text text-white-50 small mb-0">High-quality, scalable & secure solutions every time.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- On-Time Delivery -->
+                            <div class="col-md-6 col-12">
+                                <div class="why-item d-flex align-items-start p-3 rounded h-100 transition-all border border-secondary-subtle">
+                                    <div class="why-icon-box me-3 rounded-circle d-flex align-items-center justify-content-center flex-shrink-0 bg-danger-dark">
+                                        <i class="bi bi-clock-history text-white fs-5"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="why-item-title fw-bold fs-6 text-white mb-1">On-Time Delivery</h3>
+                                        <p class="why-item-text text-white-50 small mb-0">We deliver projects on time without compromising quality.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- 24/7 Support -->
+                            <div class="col-md-6 col-12">
+                                <div class="why-item d-flex align-items-start p-3 rounded h-100 transition-all border border-secondary-subtle">
+                                    <div class="why-icon-box me-3 rounded-circle d-flex align-items-center justify-content-center flex-shrink-0 bg-purple-dark">
+                                        <i class="bi bi-headset text-white fs-5"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="why-item-title fw-bold fs-6 text-white mb-1">24/7 Support</h3>
+                                        <p class="why-item-text text-white-50 small mb-0">Round-the-clock support whenever you need us.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Solutions / Portfolio Section -->
+        <section id="solutions" class="portfolio-section py-6">
+            <div class="container">
+                <div class="section-header text-center max-w-700 mx-auto mb-5">
+                    <span class="section-subtitle text-uppercase text-danger-coral fw-bold small d-inline-block mb-2">Our Solutions</span>
+                    <h2 class="section-title fw-bold text-blue-dark mb-3">Innovative Solutions We Have Delivered</h2>
+                </div>
+                
+                <div class="row g-4 mt-2" id="portfolio">
+                    <!-- Project 1 -->
+                    <div class="col-md-6 col-12">
+                        <article class="portfolio-card bg-white border rounded overflow-hidden transition-all h-100">
+                            <div class="portfolio-img-wrapper overflow-hidden bg-light border-bottom position-relative">
+                                <img src="images/portfolio-employee.png" alt="Employee HR Portal dashboard interface" class="img-fluid portfolio-img transition-all">
+                            </div>
+                            <div class="portfolio-content p-4">
+                                <h3 class="portfolio-card-title fw-bold fs-5 mb-2">Employee Portal</h3>
+                                <p class="portfolio-card-text text-muted mb-4 small">Complete HRMS, Employee Management & Analytics Platform.</p>
+                                <a href="#contact" class="portfolio-link d-inline-flex align-items-center fw-semibold text-blue-primary">
+                                    View Case Study
+                                    <svg class="ms-2 arrow-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                        <path d="M3.33331 8H12.6666" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M8 3.33331L12.6667 7.99998L8 12.6666" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                    
+                    <!-- Project 2 -->
+                    <div class="col-md-6 col-12">
+                        <article class="portfolio-card bg-white border rounded overflow-hidden transition-all h-100">
+                            <div class="portfolio-img-wrapper overflow-hidden bg-light border-bottom position-relative">
+                                <img src="images/portfolio-aviation.png" alt="Aviation Flight Management system grid and airplane graphic" class="img-fluid portfolio-img transition-all">
+                            </div>
+                            <div class="portfolio-content p-4">
+                                <h3 class="portfolio-card-title fw-bold fs-5 mb-2">Aviation Management System</h3>
+                                <p class="portfolio-card-text text-muted mb-4 small">Flight operations, scheduling, reporting & management system.</p>
+                                <a href="#contact" class="portfolio-link d-inline-flex align-items-center fw-semibold text-blue-primary">
+                                    View Case Study
+                                    <svg class="ms-2 arrow-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                        <path d="M3.33331 8H12.6666" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M8 3.33331L12.6667 7.99998L8 12.6666" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                    
+                    <!-- Project 3 -->
+                    <div class="col-md-6 col-12">
+                        <article class="portfolio-card bg-white border rounded overflow-hidden transition-all h-100">
+                            <div class="portfolio-img-wrapper overflow-hidden bg-light border-bottom position-relative">
+                                <img src="images/portfolio-dashboard.png" alt="Enterprise Dark Theme analytics dashboard" class="img-fluid portfolio-img transition-all">
+                            </div>
+                            <div class="portfolio-content p-4">
+                                <h3 class="portfolio-card-title fw-bold fs-5 mb-2">Enterprise Dashboard</h3>
+                                <p class="portfolio-card-text text-muted mb-4 small">Real-time analytics dashboards for better business decisions.</p>
+                                <a href="#contact" class="portfolio-link d-inline-flex align-items-center fw-semibold text-blue-primary">
+                                    View Case Study
+                                    <svg class="ms-2 arrow-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                        <path d="M3.33331 8H12.6666" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M8 3.33331L12.6667 7.99998L8 12.6666" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                    
+                    <!-- Project 4 -->
+                    <div class="col-md-6 col-12">
+                        <article class="portfolio-card bg-white border rounded overflow-hidden transition-all h-100">
+                            <div class="portfolio-img-wrapper overflow-hidden bg-light border-bottom position-relative">
+                                <img src="images/portfolio-ecommerce.png" alt="E-Commerce Platform store layout" class="img-fluid portfolio-img transition-all">
+                            </div>
+                            <div class="portfolio-content p-4">
+                                <h3 class="portfolio-card-title fw-bold fs-5 mb-2">E-Commerce Platform</h3>
+                                <p class="portfolio-card-text text-muted mb-4 small">Scalable e-commerce solutions with seamless user experience.</p>
+                                <a href="#contact" class="portfolio-link d-inline-flex align-items-center fw-semibold text-blue-primary">
+                                    View Case Study
+                                    <svg class="ms-2 arrow-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                        <path d="M3.33331 8H12.6666" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M8 3.33331L12.6667 7.99998L8 12.6666" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Counter Section -->
+        <section class="stats-counter-section py-5 bg-stats-banner">
+            <div class="container">
+                <div class="row row-cols-2 row-cols-md-5 g-4 align-items-center justify-content-center text-center">
+                    <div class="col">
+                        <div class="stat-counter-item">
+                            <span class="stat-number fs-3 fw-bold text-blue-dark d-block">120+</span>
+                            <span class="stat-label text-muted small">Projects Delivered</span>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="stat-counter-item">
+                            <span class="stat-number fs-3 fw-bold text-blue-dark d-block">100+</span>
+                            <span class="stat-label text-muted small">Happy Clients</span>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="stat-counter-item">
+                            <span class="stat-number fs-3 fw-bold text-blue-dark d-block">98%</span>
+                            <span class="stat-label text-muted small">Client Satisfaction</span>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="stat-counter-item">
+                            <span class="stat-number fs-3 fw-bold text-blue-dark d-block">5+</span>
+                            <span class="stat-label text-muted small">Years of Experience</span>
+                        </div>
+                    </div>
+                    <div class="col col-12 col-md text-center">
+                        <div class="stat-counter-item">
+                            <span class="stat-number fs-3 fw-bold text-blue-dark d-block">24/7</span>
+                            <span class="stat-label text-muted small">Support Available</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials-section py-6 bg-light-gradient">
+            <div class="container text-center">
+                <div class="section-header max-w-700 mx-auto mb-5">
+                    <span class="section-subtitle text-uppercase text-danger-coral fw-bold small d-inline-block mb-2">What Clients Say</span>
+                    <h2 class="section-title fw-bold text-blue-dark mb-3">Trusted By Our Clients</h2>
+                </div>
+                
+                <!-- Testimonials Grid/Carousel -->
+                <div class="row g-4 mt-2 justify-content-center">
+                    <!-- Testimonial 1 -->
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <div class="testimonial-card p-4 bg-white border rounded h-100 d-flex flex-column text-start justify-content-between position-relative transition-all">
+                            <span class="quote-mark text-danger-coral position-absolute opacity-25" aria-hidden="true">“</span>
+                            <div class="testimonial-text-content z-1 position-relative">
+                                <div class="rating-stars text-warning mb-3">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+                                <p class="testimonial-desc text-muted mb-4 small italic">
+                                    "Web Tech Empower delivered an exceptional solution for our business. Their team is professional, skilled and highly cooperative."
+                                </p>
+                            </div>
+                            <div class="client-info-box d-flex align-items-center mt-3 border-top pt-3">
+                                <img src="images/avatar-rajesh.png" alt="Rajesh Kumar, CEO of Tech Solutions" class="client-avatar rounded-circle me-3 border">
+                                <div>
+                                    <h4 class="client-name fw-bold small mb-0 text-blue-dark">Rajesh Kumar</h4>
+                                    <span class="client-role text-muted small">CEO, Tech Solutions</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Testimonial 2 -->
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <div class="testimonial-card p-4 bg-white border rounded h-100 d-flex flex-column text-start justify-content-between position-relative transition-all">
+                            <span class="quote-mark text-danger-coral position-absolute opacity-25" aria-hidden="true">“</span>
+                            <div class="testimonial-text-content z-1 position-relative">
+                                <div class="rating-stars text-warning mb-3">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+                                <p class="testimonial-desc text-muted mb-4 small italic">
+                                    "Excellent experience working with them. They understood our requirements perfectly and delivered beyond our expectations."
+                                </p>
+                            </div>
+                            <div class="client-info-box d-flex align-items-center mt-3 border-top pt-3">
+                                <img src="images/avatar-anita.png" alt="Anita Sharma, Project Manager" class="client-avatar rounded-circle me-3 border">
+                                <div>
+                                    <h4 class="client-name fw-bold small mb-0 text-blue-dark">Anita Sharma</h4>
+                                    <span class="client-role text-muted small">Project Manager</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Testimonial 3 -->
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <div class="testimonial-card p-4 bg-white border rounded h-100 d-flex flex-column text-start justify-content-between position-relative transition-all">
+                            <span class="quote-mark text-danger-coral position-absolute opacity-25" aria-hidden="true">“</span>
+                            <div class="testimonial-text-content z-1 position-relative">
+                                <div class="rating-stars text-warning mb-3">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+                                <p class="testimonial-desc text-muted mb-4 small italic">
+                                    "Their support and maintenance services are outstanding. Highly recommended for any IT solutions."
+                                </p>
+                            </div>
+                            <div class="client-info-box d-flex align-items-center mt-3 border-top pt-3">
+                                <img src="images/avatar-vikram.png" alt="Vikram Singh, CTO of Global Systems" class="client-avatar rounded-circle me-3 border">
+                                <div>
+                                    <h4 class="client-name fw-bold small mb-0 text-blue-dark">Vikram Singh</h4>
+                                    <span class="client-role text-muted small">CTO, Global Systems</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Dot Carousel indicator representation -->
+                <div class="carousel-dots-wrapper d-flex justify-content-center gap-2 mt-4 pt-3">
+                    <button class="dot-btn active" aria-label="Slide 1"></button>
+                    <button class="dot-btn" aria-label="Slide 2"></button>
+                    <button class="dot-btn" aria-label="Slide 3"></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog & Insights Section -->
+        <section id="blog" class="blog-section py-6">
+            <div class="container">
+                <div class="row align-items-end mb-5 text-center text-md-start">
+                    <div class="col-md-8">
+                        <span class="section-subtitle text-uppercase text-danger-coral fw-bold small d-inline-block mb-2">Latest Insights</span>
+                        <h2 class="section-title fw-bold text-blue-dark mb-0">Our Blog & News</h2>
+                    </div>
+                    <div class="col-md-4 text-md-end mt-3 mt-md-0">
+                        <a href="#blog" class="view-posts-link fw-semibold text-blue-primary d-inline-flex align-items-center">
+                            View All Posts
+                            <svg class="ms-2 arrow-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path d="M3.33331 8H12.6666" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M8 3.33331L12.6667 7.99998L8 12.6666" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="row g-4 mt-2">
+                    <!-- Blog Post 1 -->
+                    <div class="col-xl-3 col-md-6 col-12">
+                        <article class="blog-card bg-white border rounded overflow-hidden transition-all h-100 d-flex flex-column justify-content-between">
+                            <div class="blog-img-wrapper overflow-hidden bg-light position-relative">
+                                <img src="images/blog-webdev.png" alt="Concept illustration of modern web development" class="img-fluid blog-img transition-all">
+                            </div>
+                            <div class="blog-content p-3 d-flex flex-column justify-content-between flex-grow-1">
+                                <div>
+                                    <div class="blog-meta-box d-flex justify-content-between align-items-center mb-2">
+                                        <span class="blog-category badge text-danger bg-danger-subtle rounded-pill uppercase-tag fw-bold">Technology</span>
+                                        <span class="blog-date text-muted small">May 30, 2024</span>
+                                    </div>
+                                    <h3 class="blog-card-title fw-bold fs-6 mb-3 text-blue-dark">
+                                        <a href="#blog" class="text-decoration-none text-blue-dark">Top 10 Web Development Trends To Watch In 2024</a>
+                                    </h3>
+                                </div>
+                                <a href="#blog" class="blog-readmore d-inline-flex align-items-center fw-semibold text-blue-primary small">
+                                    Read More
+                                    <svg class="ms-2 arrow-icon" width="14" height="14" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                        <path d="M3.33331 8H12.6666" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M8 3.33331L12.6667 7.99998L8 12.6666" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                    
+                    <!-- Blog Post 2 -->
+                    <div class="col-xl-3 col-md-6 col-12">
+                        <article class="blog-card bg-white border rounded overflow-hidden transition-all h-100 d-flex flex-column justify-content-between">
+                            <div class="blog-img-wrapper overflow-hidden bg-light position-relative">
+                                <img src="images/blog-digital.png" alt="Sleek corporate view representing digital transformation" class="img-fluid blog-img transition-all">
+                            </div>
+                            <div class="blog-content p-3 d-flex flex-column justify-content-between flex-grow-1">
+                                <div>
+                                    <div class="blog-meta-box d-flex justify-content-between align-items-center mb-2">
+                                        <span class="blog-category badge text-danger bg-danger-subtle rounded-pill uppercase-tag fw-bold">Business</span>
+                                        <span class="blog-date text-muted small">May 15, 2024</span>
+                                    </div>
+                                    <h3 class="blog-card-title fw-bold fs-6 mb-3 text-blue-dark">
+                                        <a href="#blog" class="text-decoration-none text-blue-dark">How Digital Transformation Drives Business Growth</a>
+                                    </h3>
+                                </div>
+                                <a href="#blog" class="blog-readmore d-inline-flex align-items-center fw-semibold text-blue-primary small">
+                                    Read More
+                                    <svg class="ms-2 arrow-icon" width="14" height="14" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                        <path d="M3.33331 8H12.6666" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M8 3.33331L12.6667 7.99998L8 12.6666" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                    
+                    <!-- Blog Post 3 -->
+                    <div class="col-xl-3 col-md-6 col-12">
+                        <article class="blog-card bg-white border rounded overflow-hidden transition-all h-100 d-flex flex-column justify-content-between">
+                            <div class="blog-img-wrapper overflow-hidden bg-light position-relative">
+                                <img src="images/blog-cloud.png" alt="Cloud server racks background" class="img-fluid blog-img transition-all">
+                            </div>
+                            <div class="blog-content p-3 d-flex flex-column justify-content-between flex-grow-1">
+                                <div>
+                                    <div class="blog-meta-box d-flex justify-content-between align-items-center mb-2">
+                                        <span class="blog-category badge text-danger bg-danger-subtle rounded-pill uppercase-tag fw-bold">Development</span>
+                                        <span class="blog-date text-muted small">May 10, 2024</span>
+                                    </div>
+                                    <h3 class="blog-card-title fw-bold fs-6 mb-3 text-blue-dark">
+                                        <a href="#blog" class="text-decoration-none text-blue-dark">Cloud Solutions: Build Scalable And Secure Applications</a>
+                                    </h3>
+                                </div>
+                                <a href="#blog" class="blog-readmore d-inline-flex align-items-center fw-semibold text-blue-primary small">
+                                    Read More
+                                    <svg class="ms-2 arrow-icon" width="14" height="14" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                        <path d="M3.33331 8H12.6666" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M8 3.33331L12.6667 7.99998L8 12.6666" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                    
+                    <!-- Blog Post 4 -->
+                    <div class="col-xl-3 col-md-6 col-12">
+                        <article class="blog-card bg-white border rounded overflow-hidden transition-all h-100 d-flex flex-column justify-content-between">
+                            <div class="blog-img-wrapper overflow-hidden bg-light position-relative">
+                                <img src="images/blog-marketing.png" alt="Digital marketing workspaces visual representation" class="img-fluid blog-img transition-all">
+                            </div>
+                            <div class="blog-content p-3 d-flex flex-column justify-content-between flex-grow-1">
+                                <div>
+                                    <div class="blog-meta-box d-flex justify-content-between align-items-center mb-2">
+                                        <span class="blog-category badge text-danger bg-danger-subtle rounded-pill uppercase-tag fw-bold">Marketing</span>
+                                        <span class="blog-date text-muted small">May 05, 2024</span>
+                                    </div>
+                                    <h3 class="blog-card-title fw-bold fs-6 mb-3 text-blue-dark">
+                                        <a href="#blog" class="text-decoration-none text-blue-dark">Digital Marketing Strategies That Deliver Real Results</a>
+                                    </h3>
+                                </div>
+                                <a href="#blog" class="blog-readmore d-inline-flex align-items-center fw-semibold text-blue-primary small">
+                                    Read More
+                                    <svg class="ms-2 arrow-icon" width="14" height="14" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                        <path d="M3.33331 8H12.6666" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M8 3.33331L12.6667 7.99998L8 12.6666" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Banner Section -->
+        <section id="contact" class="cta-banner-section py-5 px-3">
+            <div class="container bg-cta-box rounded-cta p-4 p-md-5 text-white position-relative overflow-hidden shadow">
+                <div class="row align-items-center position-relative z-1 g-4">
+                    <div class="col-lg-8 col-12 d-flex flex-column flex-md-row align-items-center text-center text-md-start">
+                        <div class="cta-phone-icon-box bg-white rounded-circle d-flex align-items-center justify-content-center me-md-4 mb-3 mb-md-0 shadow-sm flex-shrink-0">
+                            <i class="bi bi-telephone-fill text-blue-primary fs-3"></i>
+                        </div>
+                        <div>
+                            <h2 class="cta-title fw-bold fs-3 text-white mb-2">Let's Build Something Amazing Together</h2>
+                            <p class="cta-desc text-white-50 mb-0">Tell us about your project and we'll turn your ideas into reality.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-12 text-center text-lg-end">
+                        <a href="#contact" class="btn btn-cta-danger d-inline-flex align-items-center justify-content-center">
+                            Get a Free Consultation
+                            <svg class="ms-2" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path d="M3.33331 8H12.6666" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M8 3.33331L12.6667 7.99998L8 12.6666" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-wrapper bg-dark-navy text-white-50 pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4 pb-5 border-bottom border-secondary-subtle">
+                <!-- Brand Info Column -->
+                <div class="col-xl-4 col-lg-3 col-12 text-center text-md-start">
+                    <div class="footer-logo d-flex align-items-center justify-content-center justify-content-md-start mb-3">
+                        <svg class="logo-icon me-2" width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <circle cx="20" cy="20" r="18" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.15)" stroke-width="2"/>
+                            <path d="M12 20C12 15.5817 15.5817 12 20 12C24.4183 12 28 15.5817 28 20C28 24.4183 24.4183 28 20 28" stroke="#0046C7" stroke-width="3" stroke-linecap="round"/>
+                            <path d="M16 24C16 21.7909 17.7909 20 20 20C22.2091 20 24 21.7909 24 24C24 26.2091 22.2091 28 20 28" stroke="#EF4444" stroke-width="3" stroke-linecap="round"/>
+                            <circle cx="20" cy="20" r="3" fill="#FFFFFF"/>
+                        </svg>
+                        <span class="brand-name fw-bold text-white fs-5"><span class="text-white">Web</span> <span class="text-blue-light">Tech</span> <span class="text-danger-coral">Empower</span></span>
+                    </div>
+                    <p class="footer-bio small mb-4">We are a leading IT solutions company helping businesses transform ideas into powerful digital products.</p>
+                    <div class="social-links-box d-flex gap-2 justify-content-center justify-content-md-start">
+                        <a href="https://facebook.com/" class="social-icon rounded-circle d-flex align-items-center justify-content-center text-white" aria-label="Facebook">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+                        <a href="https://linkedin.com/" class="social-icon rounded-circle d-flex align-items-center justify-content-center text-white" aria-label="LinkedIn">
+                            <i class="bi bi-linkedin"></i>
+                        </a>
+                        <a href="https://twitter.com/" class="social-icon rounded-circle d-flex align-items-center justify-content-center text-white" aria-label="Twitter">
+                            <i class="bi bi-twitter"></i>
+                        </a>
+                        <a href="https://instagram.com/" class="social-icon rounded-circle d-flex align-items-center justify-content-center text-white" aria-label="Instagram">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div class="col-xl-2 col-lg-2 col-md-3 col-6 text-start">
+                    <h4 class="footer-col-title text-white fw-bold fs-6 mb-3">Quick Links</h4>
+                    <ul class="footer-links list-unstyled small d-flex flex-column gap-2">
+                        <li><a href="#home" class="text-white-50 text-decoration-none">Home</a></li>
+                        <li><a href="#about" class="text-white-50 text-decoration-none">About Us</a></li>
+                        <li><a href="#services" class="text-white-50 text-decoration-none">Services</a></li>
+                        <li><a href="#solutions" class="text-white-50 text-decoration-none">Solutions</a></li>
+                        <li><a href="#portfolio" class="text-white-50 text-decoration-none">Portfolio</a></li>
+                        <li><a href="#blog" class="text-white-50 text-decoration-none">Blog</a></li>
+                        <li><a href="#contact" class="text-white-50 text-decoration-none">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Services Links -->
+                <div class="col-xl-2 col-lg-2 col-md-3 col-6 text-start">
+                    <h4 class="footer-col-title text-white fw-bold fs-6 mb-3">Services</h4>
+                    <ul class="footer-links list-unstyled small d-flex flex-column gap-2">
+                        <li><a href="#services" class="text-white-50 text-decoration-none">Web Development</a></li>
+                        <li><a href="#services" class="text-white-50 text-decoration-none">Mobile App Development</a></li>
+                        <li><a href="#services" class="text-white-50 text-decoration-none">Software Development</a></li>
+                        <li><a href="#services" class="text-white-50 text-decoration-none">Cloud Solutions</a></li>
+                        <li><a href="#services" class="text-white-50 text-decoration-none">UI/UX Design</a></li>
+                        <li><a href="#services" class="text-white-50 text-decoration-none">Digital Marketing</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Solutions Links -->
+                <div class="col-xl-2 col-lg-2 col-md-3 col-6 text-start mt-4 mt-md-0">
+                    <h4 class="footer-col-title text-white fw-bold fs-6 mb-3">Solutions</h4>
+                    <ul class="footer-links list-unstyled small d-flex flex-column gap-2">
+                        <li><a href="#solutions" class="text-white-50 text-decoration-none">Employee Portal</a></li>
+                        <li><a href="#solutions" class="text-white-50 text-decoration-none">Aviation Management</a></li>
+                        <li><a href="#solutions" class="text-white-50 text-decoration-none">Enterprise Dashboard</a></li>
+                        <li><a href="#solutions" class="text-white-50 text-decoration-none">E-Commerce Platform</a></li>
+                        <li><a href="#solutions" class="text-white-50 text-decoration-none">CRM Solutions</a></li>
+                        <li><a href="#solutions" class="text-white-50 text-decoration-none">Business Automation</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Us Info -->
+                <div class="col-xl-2 col-lg-3 col-md-3 col-6 text-start mt-4 mt-md-0">
+                    <h4 class="footer-col-title text-white fw-bold fs-6 mb-3">Contact Us</h4>
+                    <address class="footer-contact list-unstyled small d-flex flex-column gap-2 mb-0 fs-7 lh-sm">
+                        <div class="d-flex align-items-start gap-2">
+                            <i class="bi bi-geo-alt-fill text-blue-light mt-1"></i>
+                            <span>123, Tech Park, Noida, Uttar Pradesh, India - 201301</span>
+                        </div>
+                        <div class="d-flex align-items-center gap-2">
+                            <i class="bi bi-telephone-fill text-blue-light"></i>
+                            <a href="tel:+919876543210" class="text-white-50 text-decoration-none">+91 98765 43210</a>
+                        </div>
+                        <div class="d-flex align-items-center gap-2">
+                            <i class="bi bi-envelope-fill text-blue-light"></i>
+                            <a href="mailto:info@webtechempower.com" class="text-white-50 text-decoration-none">info@webtechempower.com</a>
+                        </div>
+                        <div class="d-flex align-items-center gap-2">
+                            <i class="bi bi-globe"></i>
+                            <a href="http://www.webtechempower.com" class="text-white-50 text-decoration-none">www.webtechempower.com</a>
+                        </div>
+                    </address>
+                </div>
+            </div>
+            
+            <!-- Bottom Copyright Bar -->
+            <div class="footer-bottom-bar d-flex flex-column flex-sm-row justify-content-between align-items-center pt-3 small text-center text-sm-start">
+                <span class="mb-2 mb-sm-0">&copy; 2026 Web Tech Empower. All Rights Reserved.</span>
+                <div class="d-flex gap-3">
+                    <a href="#privacy" class="text-white-50 text-decoration-none">Privacy Policy</a>
+                    <span>|</span>
+                    <a href="#terms" class="text-white-50 text-decoration-none">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap Bundle JS CDN with SRI -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>
